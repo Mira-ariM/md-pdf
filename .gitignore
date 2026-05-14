@@ -1,0 +1,8 @@
+node_modules/
+storage/
+.mdpdf-*/
+*.pdf
+.DS_Store
+npm-debug.log*
+.wrangler/
+.dev.vars

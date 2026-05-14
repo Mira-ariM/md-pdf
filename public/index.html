@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Markdown 转 PDF</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="tool">
+      <div class="title-row">
+        <div>
+          <h1>Markdown 转 PDF</h1>
+          <p>选择一个 Markdown 文件，转换完成后下载 PDF。</p>
+        </div>
+        <span class="badge">本地服务</span>
+      </div>
+
+      <div class="picker">
+        <input id="file-input" type="file" accept=".md,.markdown,text/markdown,text/plain">
+        <div class="file-card" id="file-card">
+          <div class="file-icon">MD</div>
+          <div>
+            <strong id="file-name">还没有选择文件</strong>
+            <span id="file-meta">支持 .md 和 .markdown，最大 5MB</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="choose-btn" type="button">选择文件</button>
+        <button id="convert-btn" type="button" disabled>转换为 PDF</button>
+      </div>
+
+      <div class="status" id="status" aria-live="polite"></div>
+      <a class="download" id="download-link" href="#" hidden>下载 PDF</a>
+    </section>
+  </main>
+
+  <script src="/assets/app.js" type="module"></script>
+</body>
+</html>
